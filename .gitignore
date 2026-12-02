@@ -1,0 +1,16 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Generated dependencies and caches
+**/venv/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+__MACOSX/
